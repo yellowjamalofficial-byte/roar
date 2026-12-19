@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "armoredroar.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "CameraMixin",
+    "GeoModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

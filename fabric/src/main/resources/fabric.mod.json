@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "armoredroar",
+  "version": "${version}",
+  "name": "Armored Titan Roar",
+  "description": "Крик Бронированного титана для Danny's AOT: отдельная клавиша, слышно на сотни блоков, открывается челюсть, окружающим больно и плохо.",
+  "authors": ["fan addon"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["armoredroar.fabric.ArmoredRoarFabric"],
+    "client": ["armoredroar.fabric.ArmoredRoarFabricClient"]
+  },
+  "mixins": [
+    { "config": "armoredroar.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.8.3",
+    "dannys-aot": "*"
+  }
+}
